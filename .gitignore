@@ -1,0 +1,7 @@
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+mobile/.dart_tool/
+mobile/build/
+node_modules/
+.DS_Store
